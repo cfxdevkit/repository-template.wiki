@@ -1,57 +1,61 @@
-# Running a Local Conflux Node for Development
+# Quickstart Guide
 
-If you're looking for a quick way to run a local Conflux node for development, you can use the following command:
+Welcome to the **repository-template** quickstart guide! This template provides a base structure for creating a project that can interact with the Conflux blockchain. Follow the steps below to get started quickly.
 
-```
-docker run -it -p 12537:12537 -p 8545:8545 --rm cfxdevkit/devkit-cli:latest
-```
-
-This command starts a local node with the default mnemonic:
-
-`test test test test test test test test test test test junk`
-
-> **⚠️ Warning:** The default mnemonic is publicly known. Any funds transferred using this mnemonic on a public chain will be at risk of being stolen or permanently lost. Use it only for development and testing purposes on local networks.
-
-Once the node is running, you can fund any wallet by using the faucet with the key **`f`**.
+Repository URL: [https://github.com/cfxdevkit/repository-template](https://github.com/cfxdevkit/repository-template)
 
 ---
 
-## Customizing the Keystore and Configuration
+## Using the Template Repository
 
-If you need to change the default keystore or configuration, follow these steps:
+This repository is a **GitHub template**, meaning you can easily create a new project based on it. Here's how:
 
-### Step 1: Create a Volume
+### Step 1: Use the Template
+1. Navigate to the template repository: [https://github.com/cfxdevkit/repository-template](https://github.com/cfxdevkit/repository-template).
+2. Click the green **Use this template** button in the top-right corner of the page, next to the **Watch**, **Fork**, and **Star** buttons.
 
-Create a Docker volume to persist the keystore:
+### Step 2: Choose an Option
+When you click **Use this template**, you'll see two options:
 
-```
-docker volume create devkit-keystore
-```
+#### 1. **Create a New Repository**
+   - Select this option to create a new repository in your GitHub account based on this template.  
+   - Provide a name for your new repository and click **Create repository from template**.  
+   - Once created, you can clone the repository or open it directly in **VS Code** or **Codespaces**.
 
-### Step 2: Add a New Mnemonic
-
-Run the container with the created volume and add a new mnemonic:
-
-```
-docker run --rm -it -v devkit-keystore:/home/ubuntu cfxdevkit/devkit-cli:latest wallet add
-```
-
-### Step 3: Select the Mnemonic
-
-Activate the newly added mnemonic by selecting it:
-
-```
-docker run --rm -it -v devkit-keystore:/home/ubuntu cfxdevkit/devkit-cli:latest wallet select
-```
-
-### Step 4: Start the Node
-
-Now you can start the node with your personal mnemonic. The first 10 accounts for Core and eSpace will be funded with **10k CFX**:
-
-```
-docker run --rm -it -v devkit-keystore:/home/ubuntu cfxdevkit/devkit-cli:latest
-```
+#### 2. **Open in Codespace**
+   - Select this option to immediately open the repository in **GitHub Codespaces**.  
+   - A new Codespace will be created in your account with the preconfigured development environment ready to use.
 
 ---
 
-With these steps, your Conflux node is ready to use with a custom mnemonic and keystore!
+## Cloning Locally and Using VS Code
+
+If you prefer to work locally, follow these steps after creating a repository using the template:
+
+1. **Clone Your Repository**  
+   Open a terminal and run the following command to clone your new repository:  
+   ```bash
+   git clone https://github.com/your-username/your-repository-name.git
+   ```
+
+2. **Open in VS Code**  
+   Navigate to the repository directory:  
+   ```bash
+   cd your-repository-name
+   ```  
+   Then, open the repository in **VS Code**:  
+   ```bash
+   code .
+   ```
+
+3. **Rebuild the Devcontainer (Optional)**  
+   If you have the **Remote - Containers** extension installed in VS Code, you can use the included devcontainer configuration:  
+   - Click **Reopen in Container** when prompted.  
+   - Wait for the environment to build and start.
+
+4. **Install Docker**  
+   If running the repository locally, ensure that Docker is installed and running on your machine. The development environment depends on Docker for key functionality.
+
+---
+
+Enjoy creating your project with the **repository-template**!
