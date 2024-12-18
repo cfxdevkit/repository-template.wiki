@@ -32,4 +32,4 @@ The **repository-template** is perfect for:
 
 ---
 
-Get started now and customize the **repository-template** to kickstart your blockchain development journey!
+Get started with the [Quickstart-Guide](https://github.com/cfxdevkit/repository-template/wiki/Quickstart-Guide) now and customize the **repository-template** to kickstart your blockchain development journey!
