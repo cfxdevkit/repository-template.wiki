@@ -1,5 +1,3 @@
-# Quickstart Guide
-
 Welcome to the **repository-template** quickstart guide! This template provides a base structure for creating a project that can interact with the Conflux blockchain. Follow the steps below to get started quickly.
 
 Repository URL: [https://github.com/cfxdevkit/repository-template](https://github.com/cfxdevkit/repository-template)
