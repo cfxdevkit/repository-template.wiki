@@ -11,6 +11,8 @@ Before using the template locally, ensure you have the following installed on yo
 2. **VS Code**: For local development.  
 3. **Docker**: Required to run the preconfigured development environment locally.  
 
+>Note: Using the template in **Codespace** don't require any prerequisites
+
 ---
 
 ## Using the Template Repository
@@ -55,7 +57,7 @@ If you prefer to work locally, follow these steps after creating a repository us
    code .
    ```
 
-3. **Rebuild the Devcontainer (Optional)**  
+3. **Rebuild the Devcontainer**  
    If you have the **Remote - Containers** extension installed in VS Code, you can use the included devcontainer configuration:  
    - Click **Reopen in Container** when prompted.  
    - Wait for the environment to build and start.
