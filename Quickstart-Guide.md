@@ -61,6 +61,13 @@ If you prefer to work locally, follow these steps after creating a repository us
    If you have the **Remote - Containers** extension installed in VS Code, you can use the included devcontainer configuration:  
    - Click **Reopen in Container** when prompted.  
    - Wait for the environment to build and start.
+---
+
+## Next Steps  
+  
+You are now ready to start creating your project!  
+  
+Visit the [Devkit CLI Wiki](https://github.com/cfxdevkit/deno-cli/wiki) for the available commands to manage your local Conflux node
 
 ---
 
